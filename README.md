@@ -68,10 +68,12 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yasithzz&theme=radical)](https://github.com/Yasithzz)
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yasithzz&show_icons=true&theme=radical)](https://github.com/Yasithzz)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yasithzz&layout=compact&theme=radical)](https://github.com/Yasithzz)
+[![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Yasithzz&theme=react-dark&color=ff7a18&line=ff7a18&point=ffffff&area=true)](https://github.com/Yasithzz)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+
+[![Contribution Chart](https://ghchart.rshah.org/ff7a18/Yasithzz)](https://github.com/Yasithzz)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Yasithzz&label=PROFILE%20VIEWS&color=ff7a18&style=flat-square)
 
