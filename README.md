@@ -1,6 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:1a1a1a&height=250&section=header&text=Yasitha%20Prabodhana&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Java%20%26%20Full-Stack%20Developer%20%7C%20Aspiring%20FinTech%20Engineer%20%7C%20Sri%20Lanka&descAlignY=58&descSize=18)
+# Yasitha Prabodhana
+
+### ☕ Java & Full-Stack Developer | 🏦 Aspiring FinTech Engineer | 🇱🇰 Sri Lanka
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&color=FF7A18&center=true&vCenter=true&width=900&lines=Java+%7C+Spring+Boot+Developer;Interested+in+Banking+%26+Financial+Applications;React+%7C+Node.js+%7C+MongoDB+%7C+MySQL;Building+secure%2C+reliable+and+practical+software;Looking+for+a+Software+Engineering+Internship)](https://yasithzz.github.io/yasitha-portfolio/)
 
@@ -21,15 +23,20 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 ---
 
-## 🎯 Interests & Goals
+## 🧠 Tech Passions & Interests
 
-| | Area | Why it interests me |
+> *"I like building software that people can trust, where the numbers add up and the data stays safe."*
+
+| | Domain | 💡 What Excites Me |
 |---|---|---|
-| ☕ | **Java & Spring Boot** | Strongly typed, structured back-end development for large and long-lived systems |
-| 🏦 | **Banking & Financial Applications** | Software where accuracy, security and data integrity come first |
+| ☕ | **Java & Spring Boot** | Strongly typed, well-structured back-end development for large and long-lived systems |
+| 🏦 | **Banking & Financial Applications** | Account management, transactions and payment flows where accuracy and security come first |
+| 💳 | **FinTech Software** | Building reliable digital services around money and financial data |
 | 🔐 | **Secure Application Design** | Authentication, role-based access control and safe handling of user data |
 | 🗄 | **Reliable Data Handling** | Database design, transactions and consistency (for example, atomic updates in CampusHub) |
+| 🔌 | **REST API Design** | Clean, well-tested APIs that front ends and other systems can depend on |
 | 🧪 | **Testing & Quality** | Integration tests and CI so that changes are safe to ship |
+| 🌐 | **Full-Stack Web Development** | Taking an idea from the database to a working user interface |
 
 **Goal:** to start my career as a software engineer working on Java-based back-end systems, ideally in the banking or financial technology sector.
 
@@ -124,12 +131,12 @@ I'm open to collaborating on:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasitha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasitha-subasingha-9251872ab/)
 [![GitHub](https://img.shields.io/badge/GitHub-Yasithzz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yasithzz)
 
+---
+
 <div align="center">
 
 ⚡ Passionate about building secure, reliable and user-focused software
 
 Star ⭐ the repos if they helped you!
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:ff7a18&height=100&section=footer)
 
 </div>
