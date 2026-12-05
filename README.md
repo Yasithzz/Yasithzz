@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:1a1a1a&height=250&section=header&text=Yasitha%20Prabodhana&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Junior%20Software%20Engineer%20%7C%20Sri%20Lanka&descAlignY=58&descSize=19)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:1a1a1a&height=250&section=header&text=Yasitha%20Subasingha&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Junior%20Software%20Engineer%20%7C%20Sri%20Lanka&descAlignY=58&descSize=19)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&color=FF7A18&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Spring+Boot+%7C+PHP+%7C+MySQL+%7C+Python;Building+clean+and+practical+web+apps;IT+Graduate+from+Uva+Wellassa+University)](https://yasithzz.github.io/yasitha-portfolio/)
 
