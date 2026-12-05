@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:1a1a1a&height=250&section=header&text=Yasitha%20Prabodhana&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineering%20Intern%20Seeker%20%7C%20Sri%20Lanka&descAlignY=58&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:1a1a1a&height=250&section=header&text=Yasitha%20Prabodhana&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Java%20%26%20Full-Stack%20Developer%20%7C%20Aspiring%20FinTech%20Engineer%20%7C%20Sri%20Lanka&descAlignY=58&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&color=FF7A18&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Spring+Boot+%7C+PHP+%7C+MySQL+%7C+Python;Building+clean+and+practical+web+apps;Looking+for+a+Software+Engineering+Internship)](https://yasithzz.github.io/yasitha-portfolio/)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&color=FF7A18&center=true&vCenter=true&width=900&lines=Java+%7C+Spring+Boot+Developer;Interested+in+Banking+%26+Financial+Applications;React+%7C+Node.js+%7C+MongoDB+%7C+MySQL;Building+secure%2C+reliable+and+practical+software;Looking+for+a+Software+Engineering+Internship)](https://yasithzz.github.io/yasitha-portfolio/)
 
 </div>
 
@@ -10,16 +10,47 @@
 
 ## 👋 Hey there, I'm Yasitha
 
-BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa University of Sri Lanka**, and a full-stack developer who enjoys building web applications end to end, from React interfaces to REST APIs and databases.
+BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa University of Sri Lanka**. I enjoy **Java-based development** and building full-stack web applications end to end, from React interfaces to REST APIs and databases. I'm especially interested in **banking and financial application development**, where reliability, security and correctness matter most.
 
 - 🔭 Looking for a **software engineering internship**
+- ☕ Focused on **Java and Spring Boot** back-end development
+- 🏦 Interested in **banking and financial software**
 - 🌐 Portfolio: [yasithzz.github.io/yasitha-portfolio](https://yasithzz.github.io/yasitha-portfolio/)
 - 🎓 Completed the **Python Programming** programme at the University of Moratuwa (CODL)
 - 🌱 Always learning, always building
 
 ---
 
+## 🎯 Interests & Goals
+
+| | Area | Why it interests me |
+|---|---|---|
+| ☕ | **Java & Spring Boot** | Strongly typed, structured back-end development for large and long-lived systems |
+| 🏦 | **Banking & Financial Applications** | Software where accuracy, security and data integrity come first |
+| 🔐 | **Secure Application Design** | Authentication, role-based access control and safe handling of user data |
+| 🗄 | **Reliable Data Handling** | Database design, transactions and consistency (for example, atomic updates in CampusHub) |
+| 🧪 | **Testing & Quality** | Integration tests and CI so that changes are safe to ship |
+
+**Goal:** to start my career as a software engineer working on Java-based back-end systems, ideally in the banking or financial technology sector.
+
+---
+
 ## 🛠 Tech Stack
+
+**Core: Java Back-End**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Other Back-End**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Frontend**
 
@@ -29,18 +60,8 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-**Backend**
+**Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Database & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -53,8 +74,8 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 | Project | What it does | Stack | Repo |
 |---|---|---|---|
-| **CampusHub** | Campus event and club management platform. Students browse events, register and join clubs; club admins manage events. JWT authentication, role-based access, atomic seat limits, and 16 API integration tests run in CI. | React · Node.js · Express.js · MongoDB Atlas · Vercel | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/CampusHub) |
-| **LifeMate** | Personalized lifestyle management system with a React front end and a Spring Boot back end. | React · Spring Boot · MongoDB · Python | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/LifeMate) |
+| **LifeMate** | Personalized lifestyle management system with a React front end and a Spring Boot back end. | Java · Spring Boot · React · MongoDB · Python | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/LifeMate) |
+| **CampusHub** | Campus event and club management platform. JWT authentication, role-based access, atomic seat limits so two users can never take the last seat, and 16 API integration tests run in CI. | React · Node.js · Express.js · MongoDB Atlas · Vercel | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/CampusHub) |
 | **Medigo** | Web-based wholesale pharmaceutical supply management system. MySQL database design and REST APIs tested with Postman. | React · PHP · MySQL · REST APIs | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/Medigo) |
 | **My Portfolio** | Personal portfolio built with React, Vite and React Router. | React · Vite · React Router | [![Live](https://img.shields.io/badge/Live-FF7A18?style=flat&logo=google-chrome&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/) |
 
@@ -85,9 +106,10 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 I'm open to collaborating on:
 
+- Java and Spring Boot back-end projects
+- Banking and financial application ideas (for example, account management, transactions and payment flows)
 - Full-stack web applications
 - Open source contributions
-- Side projects and startup MVPs
 
 ## 🎓 Education & Certifications
 
@@ -104,7 +126,7 @@ I'm open to collaborating on:
 
 <div align="center">
 
-⚡ Passionate about building clean, scalable, and user-focused full-stack applications
+⚡ Passionate about building secure, reliable and user-focused software
 
 Star ⭐ the repos if they helped you!
 
