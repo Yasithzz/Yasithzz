@@ -1,6 +1,6 @@
 <div align="center">
 
-# Yasitha Prabodhana
+# Yasitha Subasingha
 
 ### ☕ Java & Full-Stack Developer | 🏦 Aspiring FinTech Engineer | 🇱🇰 Sri Lanka
 
@@ -15,30 +15,9 @@
 BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa University of Sri Lanka**. I enjoy **Java-based development** and building full-stack web applications end to end, from React interfaces to REST APIs and databases. I'm especially interested in **banking and financial application development**, where reliability, security and correctness matter most.
 
 - 🔭 Looking for a **software engineering internship**
-- ☕ Focused on **Java and Spring Boot** back-end development
-- 🏦 Interested in **banking and financial software**
 - 🌐 Portfolio: [yasithzz.github.io/yasitha-portfolio](https://yasithzz.github.io/yasitha-portfolio/)
 - 🎓 Completed the **Python Programming** programme at the University of Moratuwa (CODL)
 - 🌱 Always learning, always building
-
----
-
-## 🧠 Tech Passions & Interests
-
-> *"I like building software that people can trust, where the numbers add up and the data stays safe."*
-
-| | Domain | 💡 What Excites Me |
-|---|---|---|
-| ☕ | **Java & Spring Boot** | Strongly typed, well-structured back-end development for large and long-lived systems |
-| 🏦 | **Banking & Financial Applications** | Account management, transactions and payment flows where accuracy and security come first |
-| 💳 | **FinTech Software** | Building reliable digital services around money and financial data |
-| 🔐 | **Secure Application Design** | Authentication, role-based access control and safe handling of user data |
-| 🗄 | **Reliable Data Handling** | Database design, transactions and consistency (for example, atomic updates in CampusHub) |
-| 🔌 | **REST API Design** | Clean, well-tested APIs that front ends and other systems can depend on |
-| 🧪 | **Testing & Quality** | Integration tests and CI so that changes are safe to ship |
-| 🌐 | **Full-Stack Web Development** | Taking an idea from the database to a working user interface |
-
-**Goal:** to start my career as a software engineer working on Java-based back-end systems, ideally in the banking or financial technology sector.
 
 ---
 
@@ -123,6 +102,27 @@ I'm open to collaborating on:
 🎓 **BSc (Hons) Industrial Information Technology**, Uva Wellassa University of Sri Lanka
 
 📜 **Python Programming**, Centre for Open & Distance Learning, University of Moratuwa
+
+---
+
+## 🧠 Tech Passions & Interests
+
+> *"I like building software that people can trust, where the numbers add up and the data stays safe."*
+
+| | Domain | 💡 What Excites Me |
+|---|---|---|
+| ☕ | **Java & Spring Boot** | Strongly typed, well-structured back-end development for large and long-lived systems |
+| 🏦 | **Banking & Financial Applications** | Account management, transactions and payment flows where accuracy and security come first |
+| 💳 | **FinTech Software** | Building reliable digital services around money and financial data |
+| 🔐 | **Secure Application Design** | Authentication, role-based access control and safe handling of user data |
+| 🗄 | **Reliable Data Handling** | Database design, transactions and consistency (for example, atomic updates in CampusHub) |
+| 🔌 | **REST API Design** | Clean, well-tested APIs that front ends and other systems can depend on |
+| 🧪 | **Testing & Quality** | Integration tests and CI so that changes are safe to ship |
+| 🌐 | **Full-Stack Web Development** | Taking an idea from the database to a working user interface |
+
+**Goal:** to start my career as a software engineer working on Java-based back-end systems, ideally in the banking or financial technology sector.
+
+---
 
 ## 📫 Contact
 
