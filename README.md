@@ -14,7 +14,6 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 - 🔭 Looking for a **software engineering internship**
 - 🌐 Portfolio: [yasithzz.github.io/yasitha-portfolio](https://yasithzz.github.io/yasitha-portfolio/)
-- 🎓 Completed the **Python Programming** programme at the University of Moratuwa (CODL)
 - 🌱 Always learning, always building
 
 ---
