@@ -58,4 +58,83 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 
 | Project | What it does | Stack | Repo |
 |---|---|---|---|
-| **LifeMate** | Personalized lifestyle management system with a React front end
+| **LifeMate** | Personalized lifestyle management system with a React front end and a Spring Boot back end. | Java · Spring Boot · React · MongoDB · Python | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/LifeMate) |
+| **CampusHub** | Campus event and club management platform. JWT authentication, role-based access, atomic seat limits so two users can never take the last seat, and 16 API integration tests run in CI. | React · Node.js · Express.js · MongoDB Atlas · Vercel | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/CampusHub) |
+| **Medigo** | Web-based wholesale pharmaceutical supply management system. MySQL database design and REST APIs tested with Postman. | React · PHP · MySQL · REST APIs | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/Medigo) |
+| **My Portfolio** | Personal portfolio built with React, Vite and React Router. | React · Vite · React Router | [![Live](https://img.shields.io/badge/Live-FF7A18?style=flat&logo=google-chrome&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/) |
+
+[![More projects](https://img.shields.io/badge/More%20Projects-FF7A18?style=for-the-badge&logo=github&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+
+[![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yasithzz&theme=radical)](https://github.com/Yasithzz)
+
+[![Contribution Chart](https://ghchart.rshah.org/ff7a18/Yasithzz)](https://github.com/Yasithzz)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Yasithzz&label=PROFILE%20VIEWS&color=ff7a18&style=flat-square)
+
+</div>
+
+---
+
+## 🤝 Collaboration
+
+I'm open to collaborating on:
+
+- Java and Spring Boot back-end projects
+- Banking and financial application ideas (for example, account management, transactions and payment flows)
+- Full-stack web applications
+- Open source contributions
+
+## 🎓 Education & Certifications
+
+🎓 **BSc (Hons) Industrial Information Technology**, Uva Wellassa University of Sri Lanka
+
+📜 **Python Programming**, Centre for Open & Distance Learning, University of Moratuwa
+
+---
+
+## 🧠 Tech Passions & Interests
+
+> *"I like building software that people can trust, where the numbers add up and the data stays safe."*
+
+| | Domain | 💡 What Excites Me |
+|---|---|---|
+| ☕ | **Java & Spring Boot** | Strongly typed, well-structured back-end development for large and long-lived systems |
+| 🏦 | **Banking & Financial Applications** | Account management, transactions and payment flows where accuracy and security come first |
+| 💳 | **FinTech Software** | Building reliable digital services around money and financial data |
+| 🔐 | **Secure Application Design** | Authentication, role-based access control and safe handling of user data |
+| 🗄 | **Reliable Data Handling** | Database design, transactions and consistency (for example, atomic updates in CampusHub) |
+| 🔌 | **REST API Design** | Clean, well-tested APIs that front ends and other systems can depend on |
+| 🧪 | **Testing & Quality** | Integration tests and CI so that changes are safe to ship |
+| 🌐 | **Full-Stack Web Development** | Taking an idea from the database to a working user interface |
+
+**Goal:** to start my career as a software engineer working on Java-based back-end systems, ideally in the banking or financial technology sector.
+
+---
+
+## 📫 Contact
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-yasithzz.github.io-FF7A18?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/)
+[![Email](https://img.shields.io/badge/Email-yasithaprabodhana2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasithaprabodhana2002@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasitha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasitha-subasingha-9251872ab/)
+[![GitHub](https://img.shields.io/badge/GitHub-Yasithzz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yasithzz)
+
+<div align="center">
+
+⚡ Passionate about building secure, reliable and user-focused software
+
+Star ⭐ the repos if they helped you!
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:ff7a18&height=120&section=footer)
+
+</div>
