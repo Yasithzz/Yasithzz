@@ -58,13 +58,10 @@ BSc (Hons) Industrial Information Technology undergraduate at **Uva Wellassa Uni
 | Project | What it does | Stack | Repo |
 |---|---|---|---|
 | **LifeMate** | Personalized lifestyle management system with a React front end and a Spring Boot back end. | Java · Spring Boot · React · MongoDB · Python | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/LifeMate) |
-| **CampusHub** | Campus event and club management platform with Student, Club Admin and Super Admin roles. Includes JWT login, event registration with seat limits, and 16 API integration tests run in CI. | React · Node.js · Express.js · MongoDB Atlas · Vercel | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/CampusHub) |
-| **Medigo** | Web-based wholesale pharmaceutical supply management system. MySQL database design and REST APIs tested with Postman. | React · PHP · MySQL · REST APIs | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/Medigo) |
-| **My Portfolio** | Personal portfolio built with React, Vite and React Router. | React · Vite · React Router | [![Live](https://img.shields.io/badge/Live-FF7A18?style=flat&logo=google-chrome&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/) |
+| **CampusHub** | Campus event and club management platform with role-based access, JWT login and event registration with seat limits. | React · Node.js · Express.js · MongoDB Atlas · Vercel | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/CampusHub) |
+| **Medigo** | Wholesale pharmaceutical supply management system with a MySQL database and REST APIs tested in Postman. | React · PHP · MySQL · REST APIs | [![Code](https://img.shields.io/badge/Code-181717?style=flat&logo=github)](https://github.com/Yasithzz/Medigo) |
 
 [![More projects](https://img.shields.io/badge/More%20Projects-FF7A18?style=for-the-badge&logo=github&logoColor=white)](https://yasithzz.github.io/yasitha-portfolio/)
-
----
 
 ## 📊 GitHub Stats
 
